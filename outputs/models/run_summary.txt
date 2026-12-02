@@ -1,0 +1,7 @@
+Red wine quality prediction - run summary
+Target: binary (1 = quality >= 7, 0 = quality < 7). Models: LogisticRegression(max_iter=1000) and RandomForestClassifier(random_state=42); split random_state=3, test_size=0.25; train 1199 / test 400
+Test accuracy Logistic Regression: 0.8850
+Test accuracy Random Forest: 0.9300
+Balanced accuracy Logistic Regression: 0.6160
+Balanced accuracy Random Forest: 0.8008
+Majority-class baseline accuracy: 0.8725
